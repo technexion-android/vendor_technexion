@@ -85,6 +85,10 @@ SUCCESS=1
 
 _gen_img_sh="./tn-imx-sdcard-partition.sh"
 _img_=${3:-"${_platform}_${_card_size}GB.img"}
+
+_uboot_feature=""
+[[ -n ${4} ]] && _uboot_feature="-u ${4}"
+
 echo -e "--->> Create a empty image ${_img_}"
 sudo rm -f "${_img_}"
 sudo dd if=/dev/zero of="${_img_}" bs=${_dd_bs} count=${_dd_cnt} status=progress
@@ -106,7 +110,7 @@ if [[ ${DEV_MAPPER} -eq 1 ]]; then
 fi
 
 if [[ ${SUCCESS} -eq 1 ]]; then
-	sudo ${_gen_img_sh} -f "${_platform}" -c ${_partition_table} "${_loopdev}" && sync || { msg_error "generate SD image fail"; SUCCESS=0; }
+	sudo ${_gen_img_sh} -f "${_platform}" -c ${_partition_table} ${_uboot_feature} "${_loopdev}" && sync || { msg_error "generate SD image fail"; SUCCESS=0; }
 fi
 
 detech_all_loop_dev
