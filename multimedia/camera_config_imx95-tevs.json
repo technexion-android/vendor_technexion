@@ -11,7 +11,111 @@
   "camera_metadata": [
     {
       "camera_type": "back",
-      "camera_name": "tevs@48",
+      "camera_name": "i2c@44350000/tevs@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "back",
+      "camera_name": "i2c@0/serializer@40/i2c-atr/i2c@0/tevs@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "back",
+      "camera_name": "i2c@1/serializer@40/i2c-atr/i2c@0/tevs@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "back",
+      "camera_name": "i2c@2/serializer@40/i2c-atr/i2c@0/tevs@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "back",
+      "camera_name": "i2c@3/serializer@40/i2c-atr/i2c@0/tevs@48",
       "orientation": "0",
       "mplane": "1",
       "buffer_type": "dma",
@@ -37,7 +141,111 @@
     },
     {
       "camera_type": "front",
-      "camera_name": "tevs1@48",
+      "camera_name": "i2c@42540000/tevs1@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "front",
+      "camera_name": "i2c@0/serializer@40/i2c-atr/i2c@0/tevs1@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "front",
+      "camera_name": "i2c@1/serializer@40/i2c-atr/i2c@0/tevs1@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "front",
+      "camera_name": "i2c@2/serializer@40/i2c-atr/i2c@0/tevs1@48",
+      "orientation": "0",
+      "mplane": "1",
+      "buffer_type": "dma",
+      "ActiveArrayWidth": "3840",
+      "ActiveArrayHeight": "2160",
+      "PixelArrayWidth": "3840",
+      "PixelArrayHeight": "2160",
+      "PhysicalWidth": "3.84",
+      "PhysicalHeight": "2.4",
+      "FocalLength": "3.29",
+      "MaxJpegSize": "12582912",
+      "MinFrameDuration": "16666666",
+      "MaxFrameDuration": "300000000",
+      "PreviewBuffers": 5,
+      "LibcameraBuffers": 5,
+      "OmitFrame": [
+        {
+          "width": "3840",
+          "height": "2160",
+          "omit_num": "6"
+        }
+      ]
+    },
+    {
+      "camera_type": "front",
+      "camera_name": "i2c@3/serializer@40/i2c-atr/i2c@0/tevs1@48",
       "orientation": "0",
       "mplane": "1",
       "buffer_type": "dma",
